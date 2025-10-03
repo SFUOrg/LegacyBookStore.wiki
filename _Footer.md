@@ -1,1 +1,1 @@
-© 2025, SFUOrg
+© SFUOrg, 2025
